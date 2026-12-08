@@ -35,7 +35,7 @@ User ne is project ke liye pehle se ijazat de di hai, har dafa poochhne ki zaroo
 
 - `git push --force`, `git reset --hard`, `git clean` ya koi bhi cheez jo purana kaam mita de, user se aasan lafzon mein poochhe baghair kabhi mat chalao.
 - Koi file delete karne se pehle poochho.
-- Yeh repo **public** hai (koi bhi dekh sakta hai). Password, CNIC, bank detail jaisi cheez kabhi GitHub par mat bhejo. Naya phone number, pata ya zaati tasveer bhejne se pehle user ko yaad dilao ke yeh sab ko nazar aayegi.
+- Yeh repo **public** hai (koi bhi dekh sakta hai). Password, API key, CNIC, bank detail ya zaati documents jaisi cheez kabhi GitHub par mat bhejo. Aisi files ko `.gitignore` mein daalo (zaati files `private/` folder mein rakhi ja sakti hain, woh GitHub par nahi jata). Naya phone number, pata ya zaati tasveer bhejne se pehle user ko yaad dilao ke yeh sab ko nazar aayegi.
 
 ## 5. Naye computer par pehli dafa
 

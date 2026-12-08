@@ -1,0 +1,19 @@
+# Raaz wali cheezein - yeh kabhi GitHub par nahi jayengi
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*password*
+*credentials*
+api-keys*
+.claude/settings.local.json
+
+# Zaati documents
+private/
+zaati/
+
+# Computer ki faltu files
+Thumbs.db
+desktop.ini
+.DS_Store
